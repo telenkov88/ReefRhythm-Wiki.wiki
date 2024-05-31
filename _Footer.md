@@ -1,0 +1,9 @@
+# Hardware setup, wiring, and ready-to-build projects:
+* [MKS Servo42C Driver Setup](https://github.com/telenkov88/ReefRhythm-Wiki/wiki/MKS-Servo42C-Driver-Setup)
+* [Assembly 1‐Head Dosing Peristaltic Pump](https://github.com/telenkov88/ReefRhythm-Wiki/wiki/Assembly-1%E2%80%90Head-Dosing-Peristaltic-Pump)
+* [Assembly 3‐head Doser with bottle stand](https://github.com/telenkov88/ReefRhythm-Wiki/wiki/Assembly-3%E2%80%90head-Doser-with-bottle-stand)
+
+# Firmware flashing and software settings:
+* [Flashing Custom MicroPython Firmware on ESP32 Using esptool](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/Flashing-Custom-MicroPython-Firmware-on-ESP32-Using-esptool)
+* [WhatsApp/Telegram Notifications Setup](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/Notifications-Setup)
+
