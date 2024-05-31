@@ -4,9 +4,10 @@
 * Ensure each connection is solid and insulated to prevent short circuits.
 * Keep your wires on maximum distance from ESP32 antenna to avoid poor Wi-Fi connection
 
-![Wiring scheme](https://github.com/telenkov88/ReefRhythm-Wiki/assets/26632086/b0f0273e-2549-4dda-b4f2-fa7b85d0c949)
-
-
 ## Note that:
 ### ESP32 Tx should be connected to Rx pin of Servo42C driver
 ### ESP32 Rx should be connected to Tx pin of Servo42C driver
+
+![Wiring scheme](https://github.com/telenkov88/ReefRhythm-Wiki/assets/26632086/b0f0273e-2549-4dda-b4f2-fa7b85d0c949)
+
+
