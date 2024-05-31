@@ -1,1 +1,1 @@
-Welcome to the ReefRhythm-Wiki wiki!
+Welcome to the Reef Rhythm Wiki!
